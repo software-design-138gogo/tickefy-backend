@@ -34,8 +34,9 @@ htmlcov/
 .env.*
 !.env.example
 
-# Secrets — prod private keys never committed (dev throwaway keys are OK)
+# Secrets — private keys are local, including development/test keys
 *-prod*.pem
+**/keys/*private*.pem
 
 # Logs
 *.log
